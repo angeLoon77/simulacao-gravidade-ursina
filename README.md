@@ -20,8 +20,8 @@ Simulação 3D de um sistema solar em Python, com física de gravitação real (
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/angeLoon77/SEU-REPOSITORIO.git
-   cd SEU-REPOSITORIO
+   git clone https://github.com/angeLoon77/simulacao-gravidade-ursina.git
+   cd simulacao-gravidade-ursina
    ```
 
 2. Crie e ative um ambiente virtual:
@@ -58,4 +58,4 @@ A Lua tem uma função própria (`gravidade_lua()`), calculando a força exercid
 
 ## Sobre o projeto
 
-Este é um projeto pessoal de aprendizado, feito para praticar simulação física, integração numérica e uso de uma engine 3D em Python. A ideia inicial era integrar esta simulação com dados reais de planetas obtidos de uma API (ver projeto [dados-astronomicos]), mas os dois projetos foram mantidos separados por enquanto.
+Este é um projeto pessoal de aprendizado, feito para praticar simulação física, integração numérica e uso de uma engine 3D em Python. A ideia inicial era integrar esta simulação com dados reais de planetas obtidos de uma API (ver projeto [dados-astronomicos](https://github.com/angeLoon77/api-dados-astronomicos)), mas os dois projetos foram mantidos separados por enquanto.
